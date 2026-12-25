@@ -1,0 +1,267 @@
+# staff credits, line by line as on screen; | separates the pieces of a line
+Cast
+Gihren Zabi|Banjo Ginga
+Dozle Zabi|Daisuke Gori
+Kycilia Zabi|Mami Koyama
+Garma Zabi|Katsuji Mori
+Conscon|Osamu Kato
+Akahana
+Barom|Masaru Ikeda
+Dren
+M'Quve|Kaneto Shiozawa
+Char Aznable|Shuichi Ikeda
+Casval Deikun
+Challia Bull|Shojiro Kihara
+Ramba Ral|Masashi Hirose
+Gaia|Kan Tokumaru
+Twanning|Masaharu Sato
+Mash
+Kulamp|Issei Futamata
+Ortega
+Simus Al Bakharov|Anze Mari
+Lalah Sune|Keiko Han
+Cozun Graham|Katsuhisa Hoki
+Acose|Kenichi Ogata
+Denim
+Tokwan|Koji Totani
+Cucuruz Doan
+Gadem|Tetsuo Mizushima
+Demitry|Shigeyuki Hosoi
+Gene|Norio Wakamoto
+Slender|Toshihiko Nakajima
+Flanagan Boone|Ryuzaburo Otomo
+Dr. Flanagan
+Crowley Hamon|Yumi Nakatani
+Cecilia Irene|Kikuko Inoue
+Degwin Zabi|Yuzuru Fujimoto
+Revil|Yasuo Muramatsu
+Gopp|Shigeyuki Hosoi
+Elran|Takashi Nakaki
+Tianem|Yuji Fujishiro
+Wakkein|Kazuyuki Sogabe
+Paolo Cassius|Issei Masamune
+Woody Malden|Masaaki Okabe
+Reed|Takkou Ishimori
+Matilda Ajan|Keiko Toda
+Bright Noa|Hirotaka Suzuoki
+Sleggar Law|Tessho Genda
+Ryu Jose|Shozo Iizuka
+Mirai Yashima|Fuyumi Shiraishi
+Amuro Ray|Toru Furuya
+Kai Shiden|Toshio Furukawa
+Hayato Kobayashi|Kiyonobu Suzuki
+Sayla Mass|Yo Inoue
+Fraw Bow|Rumiko Ukai
+Tem Ray|Motomu Kiyokawa
+Mosk Han|Kan Tokumaru
+Haman Karn|Yoshiko Sakakibara
+Mouar Pharaoh
+Mineva Zabi|Miki Ito
+Jamitov Hymem|Tomomichi Nishimura
+Bask Om|Daisuke Gori
+Jamaican|Keaton Yamada
+Paptimus Scirocco|Bin Shimada
+Jerid Messa|Kazuhiko Inoue
+Kacricon Cacooler|Koji Totani
+Yazan Gable|Hochu Otsuka
+Emma Sheen|Maya Okamoto
+Four Murasame|Saeko Shimazu
+Rosamia Badam|Kayoko Fujii
+Buran Blutarch|Hidetoshi Nakamura
+Lila Milla Rira|Shoko Tsuda
+Blex Forer|Ikuya Sawaki
+Henken Bekkener|Jurota Kosugi
+Quattro Bajeena|Shuichi Ikeda
+Apolly|Issei Futamata
+Roberto|Kozo Shioya
+Reccoa Londe|Masako Katsuki
+Kamille Bidan|Nobuo Tobita
+Fa Yuiry|Yukiko Iwai
+Desert Rommel|Tessho Genda
+Chara Soon|Hazuki Monma
+Mashymre Cello|Kenyu Horiuchi
+Rakan Dahkaran|Ryusuke Obayashi
+Glemy Toto|Tsutomu Kashiwakura
+Steiner|Yosuke Akimoto
+Misha|Yu Shimaka
+Garcia|Bin Shimada
+Bernie|Koji Tsujitani
+Chris|Megumi Hayashibara
+Aiguille Delaz|Kiyoshi Kobayashi
+Neuen Bitter|Masaru Ikeda
+Cima Garahau|Mari Mashiba
+Dreyse|Takashi Nakaki
+Anavel Gato|Akio Otsuka
+Kelly Layzner|Tessho Genda
+Billy Gradle|Minoru Inaba
+Karius|Nobuo Tobita
+Juri Hasler|Shin Aomori
+Green Wyatt|Hideyuki Tanaka
+John Kowen|Takeshi Watabe
+Eiphar Synapse|Chikao Otsuka
+South Burning|Masashi Sugawara
+Bernard Monsha|Chafurin
+Alpha A. Bate|Koji Totani
+Chap Adel|Masayuki Mikimoto
+Kou Uraki|Ryo Horikawa
+Chuck Keith|Yoshiharu Yamada
+Ginias Sahalin|Sho Hayami
+Aina Sahalin|Kikuko Inoue
+Norris Packard|Osamu Ichikawa
+Shiro Amada|Nobuyuki Hiyama
+Karen Joshua|Mami Koyama
+Terry Sanders Jr.|Tessho Genda
+Jidan Nickard|Ichiro Nagai
+Kusko Al|Yoshiko Sakakibara
+Johnny Ridden|Kazuhiko Inoue
+Shin Matsunaga|Hidetoshi Nakamura
+Nimbus Schterzen|Sho Hayami
+Marion Welch|Megumi Hayashibara
+Chroust Moses|Motomu Kiyokawa
+Philip Hughes|Norio Wakamoto
+Samana Fyuris|Tomokazu Seki
+Alph Kamra|Hochu Otsuka
+Vish Donahue|Hiroaki Hirata
+Master P. Rayer|Koichi Yamadera
+Leon Riefei|Masayuki Mikimoto
+Maximilian|Mitsuru Miyamoto
+Proto Zero|Hikaru Midorikawa
+Leila Raymond|Miki Ito
+Side 6 Representative|Hidetoshi Nakamura
+Lunar Representative|Kan Tokumaru
+Jupiter Fleet Rep.|Shozo Iizuka
+War Industry Exec. A|Takashi Nakaki
+War Industry Exec. B|Issei Futamata
+Zeon General|Chafurin
+Zeon Officer A|Hiroaki Hirata
+Zeon Officer B|Masaharu Sato
+Federation General|Minoru Inaba
+Federation Secretary|Nobuo Tobita
+Federation Officer A|Masashi Sugawara
+Federation Officer B|Masayuki Mikimoto
+Officer A|Kiyonobu Suzuki
+Officer B|Toshio Furukawa
+Officer C|Shin Aomori
+Officer D|Mari Mashiba
+Narration|Ichiro Nagai
+Staff
+Executive
+Producer|Shin Unozawa
+Chief Producer|Takashi Aoyama
+Hirofumi Inagaki
+Producer|Norihiko Ushimura
+Director
+Game Design|Shinji Namikawa
+Game Scenario
+Program Chief|Taku Fukuoka
+Graphics Chief|Tatsushi Hashimoto
+Planning|Shinji Namikawa
+Takahiro Kano
+Programming|Taku Fukuoka
+Katsumasa Kimura
+Hirokazu Tanaka
+Hiroyuki Nakatsukasa
+Handmade Games
+Seiji Ishizuka
+Nobuo Fukui
+Minoru Hattori
+Highwaystar
+Kenichi Nishikawa
+Thunderstone
+Hirohide Mizuochi
+Graphics|Tatsushi Hashimoto
+Toshiaki Toyoda
+Atsushi Iwata
+Shuji Watanabe
+Kiyoshi Fujita
+Sign Projects
+CG Movies|Toshiaki Toyoda
+Atsushi Iwata
+Sound|Hiroaki Yanagishita
+Debugging Staff|Takayuki Itagaki
+Masaaki Nakagawa
+Jun Hirata
+Takatomo Oyama
+Shinya Kikuchi
+Tomohiro Narita
+Animation Part
+Storyboard
+Direction|Tsukasa Dokite
+Animation Director
+Key Animation|Studio Dub
+Shinichi Sakuma
+Katsunori Enomoto
+Tetsuya Ishikawa
+Satoshi Tazawa
+Tsukasa Dokite
+In-between Animation|Studio Dub
+Reiko Saito
+Kiyoaki Maeda
+Tomohiro Zaizen
+Katsuhiro Yokoyama
+Kazuko Otake
+Akihiro Saito
+Liu Jun
+Seoul Dub
+Shanghai Dub
+In-between Check|Miki Otani
+Color Design|Fumie Maebayashi
+Coloring|M.I.
+Akemi Tejima
+Toru Kawamura
+Kazuhiro Mikami
+Nobuto Takagi
+Miho Suzuki
+Miyuki Sato
+Digital Paint|M.I.
+Yoshiki Ito
+Atsuko Iiyama
+Ayumi Ando
+Shinichi Yoneda
+Backgrounds|Kyoto Animation
+Hiroshi Igaki
+Hideki Kaneko
+Kazuhiro Arai
+Special Effects|Yutaka Hoshiba
+Marix
+Photography Director|Kumiko Taniguchi
+Photography|Asahi Production
+Hiroshi Fukuda
+Yoichi Ogami
+Jun Tamura
+Shinya Sawada
+Nobumasa Hanai
+Mitsugu Hatori
+Akihiko Fujino
+Koji Toki
+Editing|Jay Film
+Shigeyuki Yamamori
+Tohei Ito
+Film Developing|Tokyo Laboratory
+Theme Song|"Ai Senshi"
+Lyrics|Rin Iogi
+Music|Daisuke Inoue
+Vocals|Daisuke Inoue
+Recording Director|Katsuyoshi Kobayashi
+Sound Effects|Masahiro Shoji
+Fizz Sound Creation
+Sound Mixing|Hisanori Oshiro
+Hisashi Yamamoto
+Recording Studio|APU Studio
+Sound Production|Audio Planning U
+Production Assistant|Hiromi Ogawa
+Producer|Hideyuki Tomioka
+Production|Sunrise
+Music Producer|H. Hayakawa (Hayakawaya)
+Music|Norimasa Yamanaka
+Publicity|Toshiyuki Hasegawa
+Hirotaka Watanabe
+Katsunori Kubo
+Jun Kazumi
+Package Illustration|Yoshikazu Yasuhiko
+Special Thanks|Koji Hoshikawa
+Fuyuki Nishizawa
+Kosaku Kawamoto
+Toshio Kimura
+Developed by BEC Co., Ltd.
+Produced by Bandai Co., Ltd.

@@ -1,0 +1,75 @@
+155 General Revil
+156 General Revil
+157 Elran (Federation, secretly a spy for M'Quve)
+158 Federation White Base side officer
+159 Gihren Zabi
+160 Gihren Zabi
+161 Dozle Zabi
+162 Dozle Zabi (early, at Solomon)
+163 Dozle Zabi
+164 Dozle Zabi
+165 Kycilia Zabi
+166 Kycilia Zabi
+167 Kycilia Zabi
+168 Kycilia Zabi (speech, Legitimate Zeon)
+169 Garma Zabi
+170 Garma Zabi
+171 Garma Zabi (speech, Zeon Reborn)
+172 Ramba Ral
+173 Char Aznable
+174 Char's V Operation pursuit unit (Char / Dren)
+175 Mad Angler Squadron (Char)
+176 Char (returning to Zeon; to Haman)
+177 Char / Casval Rem Deikun
+178 Casval Rem Deikun (speech, Neo Zeon)
+179 Quattro Bajeena
+180 Quattro Bajeena
+181 Quattro = Casval, son of Zeon Deikun (speech)
+182 Jamitov Hymem
+183 Jamitov Hymem
+184 Jamitov Hymem (speech, Titans)
+185 Bask Om
+186 Paptimus Scirocco
+187 Paptimus Scirocco
+188 Paptimus Scirocco
+189 Paptimus Scirocco (speech)
+190 Blex Forer
+191 Blex Forer (speech, A.E.U.G.)
+192 Haman Karn
+193 Haman Karn (young)
+194 Haman Karn
+195 Haman Karn (speech, Axis)
+196 Mineva Zabi (small child)
+197 Mineva Zabi (child ruler; imperious)
+198 Aiguille Delaz
+199 Aiguille Delaz
+200 Aiguille Delaz (speech, Delaz Fleet)
+202 Anavel Gato
+203 Cima Garahau
+204 Federation development department engineer
+205 Cyber Newtype (man)
+206 Cyber Newtype (man)
+207 Cyber Newtype (man)
+208 Zeon officer reporting to Gihren
+209 Tianem
+210 Matilda Ajan
+211 Matilda Ajan (supply corps)
+212 Wakkein
+213 Lieutenant Ray (Tem Ray), development department
+214 Federation development department engineer
+215 Sovereign Degwin Zabi
+216 M'Quve
+217 M'Quve
+218 M'Quve
+219 Lalah / Newtype girl, or an aide (see the lines)
+220 Lalah Sune
+221 Flanagan Institute scientist
+222 Dr. Kurst (EXAM)
+223 Nimbus Schterzen
+224 Gopp / Jaburo top brass
+225-240 staff officer / operator reporting to the commander
+241 company or neutral-side representative
+242 company or neutral-side representative
+243 company or neutral-side representative
+244 company representative
+245 company representative

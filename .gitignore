@@ -1,0 +1,34 @@
+# Original discs, test discs, patches: never commit
+*.bin
+*.cue
+*.img
+*.iso
+*.xdelta
+/test_*/
+/release*/
+# Anything extracted from the discs, and analysis output
+/work/
+/captures/
+# Emulator files: BIOS, memory cards, save states
+*.mcd
+*.mcr
+*.sav
+*.sstate
+__pycache__/
+*.dll
+*.so
+# The game's own (Japanese) text
+/script/*.xlsx
+/script/ja*.tsv
+/script/names_src.txt
+/script/batches/
+/script/ocr/
+# Local working notes
+/CLAUDE.md
+/CLAUDE_CODE_PROMPT.md
+/REVIEW_LOG.md
+/docs/progress.md
+/docs/PLAN.md
+/docs/translation_brief.md
+/tools/redux/plans/*
+!/tools/redux/plans/press.lua

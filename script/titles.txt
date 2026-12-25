@@ -1,0 +1,31 @@
+# plan titles: disc 1 file number = English (picture 132x21)
+893=Mass-Produced MS;894=GM: Cold Climate;895=High-Performance GM;896=GM Command: Space Use;897=Improved GM;898=GM Output Boost Test;899=High-Performance GM;900=Titans MS Development
+901=New GM Development;903=Improved GM II;904=Lightweight GM;905=Sniper GM;906=Improved Sniper GM;907=Artillery GM;908=Improved Artillery GM;909=Underwater GM;910=Improved Underwater GM
+911=Mobile Support Tank;912=Guntank Mass Production;913=Local Defense Vehicle;914=Mobile Support Artillery;915=Guncannon: Add Weapon;916=Guncannon: Heavy Armor;917=New Guncannon;918=Improved Guncannon
+919=Mobile Infantry Prototype;920=Close Combat Mobile Inf.;921=Gundam: Add Weapon;922=MC Test Unit;923=Titans MS Development;924=Supr. Cmdr. Casval's MS;925=Newtype Gundam;926=Alex: Extra Armor Plan
+927=Gundam: Extra Armor Plan;928=Gundam: Heavier Armor;929=Mobile Anti-Ship Battery;930=Ground MS Mass Prod.;931=GM (G): Add Weapon;932=Ground Combat MS;933=Gundam (G): Add Weapon 1;934=Gundam (G): Add Weapon 2
+935=Improved Gundam (G);936=Close Combat Gundam;937=EXAM Test 1;938=EXAM Test 2;939=Nimbus's Custom MS;940=EXAM Test 3;941=Gundam Dev. Project 1;942=Gundam Dev. Project 1-2;943=Gundam Dev. Project 2
+944=Gundam Dev. Project 3-2;945=Gundam Dev. Project 3-1;946=Gundam Dev. Project 4;947=Gundam Dev. Project X;948=Improved Gerbera Tetra;949=New Gundam Development;950=Mk-II: Add Weapon;952=A.E.U.G. Version
+955=Gamma Gundam;956=Quattro's Custom MS;957=Project Z 1;958=Project Z 2;960=Giant Newtype MS;962=Transformable Air MS;964=Fast Transformable MS;966=Transformable Newtype MS;968=Transformable MS
+970=New Transformable MS;972=Large Transformable MS;974=Heavy Newtype MS;975=Mobile Suit Development;976=Zaku I: Add Weapon;977=Ramba Ral's Custom MS;978=Black Tri-Stars' MS;979=Zaku II Development
+980=Zaku C: Add Weapon;981=Zaku C: Add Nuke;982=Char's Custom MS;983=Zaku: Drop Nuclear Shield;984=Zaku F: Add Weapon 1;985=Zaku F: Add Weapon 2;986=S. Matsunaga's Custom MS;987=J. Ridden's Custom MS
+988=Ground Zaku;989=Zaku J: Add Weapon 1;990=Zaku J: Add Weapon 2;991=Commander Zaku;992=Zaku S: Add Weapon;993=Char's Custom MS;994=Lord Dozle's Custom MS;995=Lord Garma's Custom MS;996=Improved Zaku
+997=United Maintenance Plan 1;998=New Zaku Development;999=Hizack: Add Weapon;1000=New Zaku Development;1002=High-Performance Hizack;1003=High-Performance Hizack;1004=Improved Hizack;1005=Desert Zaku
+1006=Artillery Zaku;1007=Underwater Zaku;1008=Reconnaissance Zaku;1009=Recycled Machine;1010=High Mobility Zaku;1011=Zaku R: Add Weapon;1013=Improved High Mob. Zaku;1014=Zaku R1A: Add Weapon;1015=Black Tri-Stars' MS
+1016=Better High Mob. Zaku;1017=Zaku R2: Add Weapon;1018=J. Ridden's Custom MS;1019=High Mobility Test MS;1020=Psycommu Test 2;1021=Psycommu Test 3;1022=Ground Combat MS;1023=Anti-MS MS;1024=Gouf B: Add Weapon
+1025=M'Quve's Custom MS;1026=Improved Gouf;1027=Heavy Gouf;1028=Flight Test Gouf;1029=Heavy Anti-MS MS;1030=EXAM Test;1031=Heavy Mobile Suit;1033=Ramba Ral's Custom MS;1034=Enhanced Dom;1035=Desert Dom
+1036=Enhanced Dowadge;1037=Space Dom;1038=Supr. Cmdr. Casval's MS;1039=United Maintenance Plan 2;1040=Pezun Plan 1;1041=Pezun Plan 2;1042=Pezun Plan 3;1043=Pezun Plan 4;1044=MS with Beam Weapon;1045=Char's Custom MS
+1046=A. Gato's Custom MS;1048=Mass-Produced Gelgoog;1049=High Mobility Gelgoog;1053=Artillery Gelgoog;1054=Assault Gelgoog;1055=Better Assault Gelgoog;1056=Cima's Custom MS;1057=United Maintenance Plan 3
+1058=Improved Gelgoog;1059=Close Combat MS;1061=A. Gato's Custom MS;1062=Ramba Ral's Custom MS;1063=Mass-Produced Gyan;1064=High Mobility Gyan;1067=Black Tri-Stars' MS;1068=Artillery Gyan
+1069=Long-Range Artillery MS;1070=Pezun Plan 5;1071=Improved Galbaldy Alpha;1072=Assault MS;1073=Shock Assault MS;1074=Newtype MS;1075=Newtype MS Completion;1077=Axis Prototype MA;1079=Improved Work MS
+1081=New Newtype MS;1082=Amphibious MS;1083=Improved Gogg;1084=Low-Cost Amphibious MS;1085=MS for Jaburo Attack 1;1086=MS for Jaburo Attack 2;1087=MS for Jaburo Attack 3;1088=Amphibious MS: Land Use
+1089=Commander Z'Gok;1091=Improved Z'Gok;1092=MS for Jaburo Attack 4;1093=Heavy Amphibious MS;1094=Mobile Armor;1095=Space MA;1096=High-Speed Combat MA;1097=Special Combat MA;1098=Underwater MA
+1099=Anti-Fortress MA;1100=Zabi Family's MA;1101=Psycommu Test 1;1102=Newtype MA;1103=Fortress Assault MA 1;1104=Fortress Assault MA 2;1105=Fortress Assault MA 3;1106=Long-Range Artillery MA
+1107=Combat Support Pod;1108=Ball Mass Production;1109=Combat Vehicle;1110=MS Support Vehicle;1111=Giant Landship;1112=Special Combat Vehicle;1115=Landship;1116=Large Landship;1117=Core Block Development
+1120=Enhanced Core Fighter;1122=G-Parts Development;1126=Mk-II Enhancement Parts;1127=Combat Hovercraft;1128=Small Multirole Fighter;1129=High-Altitude Fighter;1130=Multirole Fighter;1131=Bomber
+1132=Heavy Bomber;1133=Anti-Submarine Patrol;1134=High-Speed Liaison Plane;1135=Assault Boat;1136=Transport Plane;1137=Improved Medea;1138=Ground Attack Fighter;1139=Lord Garma's Fighter;1143=Scout Plane
+1144=Space Fighter;1146=Attack Carrier;1151=Transport Ship;1152=Improved Columbus;1153=Space Cruiser;1154=Vinson Plan 1;1155=Improved Salamis;1156=Space Battleship;1157=Vinson Plan 2;1158=Improved Magellan
+1159=MS Carrier;1160=Better Pegasus;1161=Pegasus: More Capacity;1162=Improved Pegasus;1163=New Battleship;1164=Supply Ship;1165=Light Cruiser;1167=High-Performance Musai;1169=Musai: More Firepower
+1171=Musai: More Capacity;1173=Mobile Cruiser;1174=Improved Zanzibar;1175=Heavy Cruiser;1176=Improved Chivvay;1177=Large Battleship;1178=Improved Gwazine;1179=Super-Large Carrier;1180=Submarine
+1181=Large Submarine;1182=Improved U-Type Submarine;1183=Improved M-Type Submarine;1184=Reentry Capsule;1185=Hyaku Shiki: Add Weapon;1186=New Gundam Prototype
+902=New GM Development;953=Mk-II: Add Weapon;1001=Hizack: Add Weapon;1012=S. Matsunaga's Custom MS;1032=Black Tri-Stars' MS;1047=Ramba Ral's Custom MS;1050=J. Ridden's Custom MS;1060=Char's Custom MS;1078=Char's Custom MS;1140=Bomber;1145=Assault Boat;1147=Transport Plane

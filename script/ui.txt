@@ -1,0 +1,569 @@
+# interface pictures: file@place | kind | English     (the same picture in another file or on another disc gets the same text)
+275@490|btn|OK
+275@5f4|btn|Cancel
+275@758|btn|Move
+275@8bc|btn|Re-entry
+275@a20|btn|Load
+275@b84|btn|Deploy
+275@ce8|btn|Arms
+275@e4c|btn|Transform
+275@fb0|btn|Combine
+275@1114|btn|Separate
+275@1278|btn|Merge
+275@13dc|btn|Stats
+275@1b10|btn|Arms Type A
+275@1d00|btn|Arms Type B
+275@1ef0|btn|Arms Type C
+275@20e0|btn|Sound Setting
+275@2390|btn|Voice Output
+275@2640|btn|Message Speed
+275@28f0|btn|Battle Messages
+275@2ba0|btn|Battle Animation
+275@2e50|btn|Hex Lines
+275@3100|btn|Delegate
+275@33b0|btn|System Save
+275@3e20|btn|Scrap
+275@424c|btn|Info
+275@43b0|btn|Military
+275@4514|btn|Develop
+275@4678|btn|Diplomacy
+275@47dc|btn|Setup
+275@4940|btn|Save
+275@4aa4|btn|Special
+275@4c08|btn|End
+275@4d6c|btn|View Info
+275@501c|btn|Fund Intelligence
+275@52cc|btn|Units
+275@5430|btn|People
+275@5594|btn|Weapons
+275@56f8|btn|Areas
+275@585c|btn|Launch
+275@59c0|btn|Build
+275@5b24|btn|Refill
+275@5c88|btn|Personnel
+275@6218|btn|Vehicles
+275@637c|btn|Aircraft
+275@64e0|btn|Spacecraft
+275@6644|btn|Ships
+275@67a8|btn|Assign
+275@690c|btn|Dismiss
+275@6a70|btn|Promote
+275@6bd4|btn|Fund Basic Research
+275@6e84|btn|Fund MS Research
+275@7134|btn|Fund MA Research
+275@73e4|btn|New Weapon Dev.
+275@189ac|btn|Withdrawal
+275@18b9c|btn|Truce
+275@18d8c|btn|Attack
+275@18f7c|btn|Offer Aid
+275@1916c|btn|Request Help
+275@1935c|btn|Backroom Deal
+275@8ab0|grad:28,1,76,11,1,6|In Battle
+275@8ff4|lab|Dur.
+275@907c|lab|Sup.
+275@9104|lab|Fat.
+275@918c|lab|Mor.
+275@9200|grad:4,0,56,12,14,0|Unit List
+275@93b4|grad:4,0,56,12,14,0|People List
+275@9568|grad:4,0,56,12,14,0|Weapon List
+275@971c|grad:4,0,68,12,14,0|Area List
+275@9924|grad:6,0,92,12,15,0|Development Plans
+275@9bb8|grad:20,1,64,12,3,15|Weapon
+275@9bb8|grad:75,1,104,12,3,15|No.
+275@9bb8|grad:116,1,148,12,3,15|Funds
+275@9bb8|grad:170,1,206,12,3,15|Resources
+275@9bb8|grad:212,1,241,12,3,15|Time
+275@b0e8|lab|Rank
+275@b17c|lab|Charm
+275@b210|lab|Cmd.
+275@b2a4|lab|End.
+275@b338|lab|Exp.
+275@b3cc|lab|Melee
+275@b460|lab|Shoot
+275@b4f4|lab|React
+275@beb8|grad:6,2,34,13,14,0|Limit
+275@c5a8|grad:0,0,24,11,4,14|Search
+275@c63c|grad:0,0,24,11,4,14|Dur.
+275@c6d0|grad:0,0,24,11,4,14|Mob.
+275@c764|grad:0,0,24,11,4,14|Move
+275@c7f8|grad:0,0,24,11,4,14|Sup.
+275@c88c|grad:0,0,24,11,4,14|Cost
+275@d188|grad:0,0,28,11,4,14|Attack
+275@d258|grad:2,0,28,11,4,14|Load
+275@d588|grad:12,5,74,18,1,14|Power
+275@d588|grad:82,5,210,18,1,14|Relations
+275@d588|grad:216,5,245,18,1,14|State
+275@eb48|lab|Hostile
+275@ebe4|lab|Bad
+275@ec80|lab|Fair
+275@ed18|lab|Good
+275@edac|lab|Close
+275@fe10|lab|Federation
+275@ff6c|lab|Zeon
+275@100b0|lab|Titans
+275@101d0|lab|Legitimate Zeon
+275@10314|lab|Zeon Reborn
+275@10458|lab|Neo Zeon
+275@10594|lab|A.E.U.G.
+275@1063c|lab|Axis
+275@1072c|lab|Delaz Fleet
+275@10878|lab|Lunar Cities
+275@10ba8|lab|War Industry
+275@10cd8|lab|Enemy Industry
+275@11d94|lab|Bases
+275@11ebc|lab|Inc.
+275@11f50|lab|Prod.
+275@11fe4|lab|Basic
+275@12164|lab|Foe
+275@121e4|lab|Tech LV
+275@122d0|lab|Spec.
+275@12364|lab|Held
+275@123f8|lab|Areas
+275@124ec|lab|Units
+275@125c4|lab|Veh.
+275@12658|lab|Air
+275@126ec|lab|Space
+275@12780|lab|Ships
+275@12ac4|grad:8,4,80,17,1,14|Dev. Ability
+275@13d5c|grad:8,1,54,13,1,14|Funds
+275@13f60|grad:50,0,106,13,1,14|Offer
+275@14470|line|Funds:
+275@145ec|line|Resources:
+275@14768|line|Technology:
+275@148e4|line|Forces:
+275@14a60|line|Develop.:
+275@14bdc|line|- Military technology
+275@14e78|line|- Development plans
+275@15ae0|grad:10,5,76,18,1,14|Intelligence
+275@15ae0|grad:12,30,88,43,1,14|Info Gathering
+275@15ae0|grad:130,30,238,43,1,14|Obtain Enemy Tech
+275@15ae0|grad:12,53,118,66,1,14|Detect Enemy Moves
+275@15ae0|grad:130,53,238,66,1,14|Obtain Enemy Plans
+276@4168|btn|Wait
+276@42cc|btn|Capture
+276@4430|btn|Enter
+276@4594|btn|Retreat
+276@46f8|btn|Attack
+276@485c|btn|Search
+276@49c0|btn|Formation
+276@4b24|btn|Switch
+276@4c88|btn|Ability
+276@4dec|btn|Scatter
+276@4f50|btn|Disrupt
+276@50b4|btn|Bombard
+276@5218|btn|Resupply
+276@537c|btn|Area Map
+276@562c|btn|World Map
+276@58dc|btn|Unit List
+276@5b8c|btn|Setup
+276@5e3c|btn|Suspend Game
+276@60ec|btn|End Phase
+277@58|btn|Counter
+277@1bc|btn|Defend
+277@86b4|grad:27,3,81,17,1,14|Start Battle
+277@86b4|grad:6,24,78,37,1,14|Battle Scene
+278@17f0|lab|MC Tech
+278@18dc|lab|NT Study
+278@19b8|lab|RX Series Recovery
+278@1b84|lab|A Baoa Qu
+278@1c94|lab|Axis
+278@1d58|lab|Astaroth
+278@1e40|lab|Apsalus
+278@1f24|lab|Thorns
+278@1fe4|lab|A.E.U.G.
+278@207c|lab|Speech
+278@2110|lab|Augusta
+278@21e8|lab|Odessa
+278@22a8|lab|Dev. Plan
+278@23a0|lab|California
+278@24dc|lab|Garma's Funeral
+278@26f4|lab|Gundam
+278@27bc|lab|Institute
+278@28c0|lab|Gyan
+278@2954|lab|Upgrade
+278@2a4c|lab|Cyber NT
+278@2b44|lab|Kilimanjaro
+278@2c70|lab|Granada
+278@2d38|lab|Gryps 2
+278@2e20|lab|Plan
+278@2ea8|lab|Gelgoog
+278@2f84|lab|Study
+278@3014|lab|Institute
+278@313c|lab|Offensive
+278@3238|lab|Side 3
+278@32f0|lab|Adopt
+278@3384|lab|Oper.
+278@3418|lab|Support
+278@356c|lab|Jaburo
+278@363c|lab|Conquest
+278@3734|lab|Infiltrate
+278@382c|lab|Solar Ray
+278@38e8|lab|Solar System
+278@39f4|lab|Superior Race II
+278@3bd4|lab|Titans
+278@3cc4|lab|Test Pilots
+278@3e0c|lab|Unified
+278@3f0c|lab|Torrington
+278@3fe0|lab|New York
+278@4094|lab|Hawaii
+278@412c|lab|Vinson
+278@41dc|lab|Flanagan
+278@44d0|lab|Pezun
+278@4560|lab|Belfast
+278@4654|lab|Star One
+278@46f4|lab|Madras
+278@47a4|lab|Murasame
+278@4854|lab|La Vie en Rose
+278@4a98|lab|Draft
+278@4c20|lab|Rubicon
+278@4cd8|lab|Enh. NT
+278@4f48|lab|Landing
+278@503c|lab|Seize New Gundam
+278@51ec|lab|Stardust
+281@2d8|grad:4,1,48,17,14,0|Funds
+281@498|grad:0,1,40,17,14,0|Resources
+284@3060|grad:4,20,42,32,1,0|Units
+284@3060|grad:4,38,42,51,1,0|Officers
+284@52f0|lab|Neutral
+364@9ee8|grad:8,7,112,20,1,14|Minovsky Density
+364@a42c|grad:8,7,112,20,1,14|Command Range
+1187@10c|grad:24,1,76,15,1,14|Funds
+1187@b44|grad:14,1,81,14,1,14|Fund Plan
+1187@df4|grad:14,1,81,14,1,14|Add Funds
+1187@10a4|grad:16,1,81,14,1,14|Show Next
+1187@1354|grad:36,1,72,14,1,14|Done
+1187@1604|grad:14,1,41,14,1,14|Exit
+1752@65db8|box|No memory card in the slot.
+1752@66998|box|The data is corrupted.
+1752@67578|box|Could not read the data.
+1752@68158|box:0,48|Loading the data.|Do not remove the memory card.
+1752@696bc|box|Checking the memory card.|Do not remove it.
+1752@6abcc|box|This memory card is not formatted.
+1752@6b800|box:0,61|Loading the suspend data from slot 1.|Do not remove the memory card.
+1752@6d1fc|box|There is no data.
+1752@6d944|box|This suspend data is for the Zeon disc. Please insert the memory card you used at startup.
+2:1879@6a8e8|box|This suspend data is for the Federation disc. Please insert the memory card you used at startup.
+1752@6f61c|title|Ai Senshi (Opening)
+1752@6f938|title|Outbreak of the One Year War
+1752@6fb98|title|Return of the Hero
+1752@6fde4|title|Operation V Begins
+1752@7001c|title|Operation V Ends
+1752@70224|title|Side 7 Encounter (Federation)
+1752@70678|title|White Base Combat Report
+1752@70a34|title|Operation Odessa
+1752@70c64|title|Odessa Occupied (Federation)
+1752@7103c|title|Operation Star One
+1752@71228|title|The Solar System Fires
+1752@71508|title|The A Baoa Qu Offensive
+1752@71828|title|The Solar Ray Fires
+1752@71a64|title|A Baoa Qu Occupied
+1752@71cfc|title|Battle for the Zeon Homeland
+1752@71f9c|title|A Brief Peace, a New Turmoil
+1752@72414|title|Ghosts of Zeon (Total Victory OP)
+1752@728f0|title|Zeon Once Again (Points Victory OP)
+1752@72da4|title|A New Enemy (Points Defeat OP)
+1752@73278|title|A Vow of Peace
+1752@734b0|title|The Titans Form (Jamitov)
+1752@738e8|title|The Titans Form (Scirocco)
+1752@73cec|title|Neo Zeon Forms
+1752@73f7c|title|The A.E.U.G. Forms
+1752@74154|title|Axis Forms
+1752@74390|title|The Delaz Fleet Forms
+1752@7467c|title|Zeon Has No Men Left! (Speech)
+2:1879@6c5c0|title|Assault on Jaburo (Opening)
+2:1879@6c9e0|title|Outbreak of the One Year War
+2:1879@6cc40|title|The Great Miscalculation
+2:1879@6cea4|title|The Invasion of Earth Begins
+2:1879@6d238|title|Odessa Occupied (Zeon)
+2:1879@6d60c|title|The Invasion of Earth Succeeds
+2:1879@6da7c|title|Side 7 Encounter (Zeon)
+2:1879@6dec0|title|The State Funeral for Garma
+2:1879@6e130|title|White Base Engagement Report
+2:1879@6e4c4|title|Landing at Jaburo
+2:1879@6e7c0|title|The Solar Ray Fires
+2:1879@6e9ec|title|The Luna II Offensive
+2:1879@6ecb8|title|2nd Operation British
+2:1879@6f044|title|The Drop on Jaburo
+2:1879@6f33c|title|A Brief Peace, a New Turmoil
+2:1879@6f798|title|Complete Rule (Total Victory OP)
+2:1879@6fcd0|title|Ambition Once Again (Points Victory OP)
+2:1879@7017c|title|Space in Chaos (Points Defeat OP)
+2:1879@70654|title|Endless Ambition
+2:1879@70930|title|The Titans Form (Jamitov)
+2:1879@70d44|title|The Titans Form (Scirocco)
+2:1879@71120|title|Legitimate Zeon Forms
+2:1879@713dc|title|Zeon Reborn Forms
+2:1879@71690|title|Neo Zeon Forms
+2:1879@71d3c|title|Stand Up, People! (Speech)
+1752@3fa4|metal|Mechanics
+1752@47b8|metal|Characters
+1752@50c0|metal|Movie Replay
+13@3884|metal|Federation
+13@3f40|metal|Fed. Special
+13@4838|metal|Titans
+13@4ddc|metal|Jamitov
+13@50d0|metal|Scirocco
+13@5348|metal|Delaz Fleet
+13@5acc|metal|A.E.U.G.
+13@5e6c|metal|Zeon
+13@647c|metal|Legitimate Zeon
+13@6a78|metal|Zeon Reborn
+13@7094|metal|Neo Zeon
+13@7b00|metal|Zeon Special
+13@8434|metal|Slot
+274@160|grad:138,5,160,19,1,14|Thin
+274@df0|grad:0,5,22,19,1,14|king
+274@1a80|lab|Thinking
+274@1b88|lab:14,3|Zeon
+274@1d94|lab:14,3|Federation
+274@1f8c|lab:14,3|Delaz Fleet
+274@2110|lab:14,3|Neo Zeon
+274@22f0|lab:14,3|Legitimate Zeon
+274@250c|lab:14,3|Zeon Reborn
+274@2710|lab:14,3|Axis
+274@28a0|lab:14,3|A.E.U.G.
+274@29ec|lab:14,3|Titans
+4229@d4|grad:16,1,72,13,14,0|Hide Text
+4229@2f8|line|From
+1837@b4|box|Save your data?
+1837@148c|box|Overwrite the data?
+1837@2864|box|Saving the data.|Do not remove the memory card.
+1837@4398|box|Suspend the game?
+1837@55d8|box|Checking the memory card.
+1837@6c00|box|Descend to a ground area?
+1837@80dc|box|Enter the enemy area?
+1837@945c|box|Enter the neutral area?
+1837@a938|box|Retreat from this area?
+1837@bfd0|box|Select the|front row.
+1837@cc0c|box|Select the|middle row.
+1837@d848|box|Select the|back row.
+1837@e484|box|Select the unit|to switch to.
+1837@f3f0|box|Select the unit|to merge with.
+1837@1035c|box|Select the unit|to attack.
+1837@112c8|box|Select the unit|to counter.
+1837@12234|box|Set the target|to bombard.
+1837@131a0|box|End the action phase?
+1837@14b04|box|Scrap this unit?|Its resources will not|be recovered.
+1837@16600|box|Some units can't go there and were not given the move.
+1837@180fc|box|No memory card|in the slot.
+1837@19910|box|Could not access|the memory card.
+1837@1b124|box|This memory card is not formatted.|Format it?
+1837@1ce54|box|Not enough free space.
+1837@1def4|box|Could not write|the data.
+1837@21958|box|Overwrite the data?|The previous record|will be lost.
+1837@23838|box|Save your data?
+1837@25158|box|Formatting.|Do not remove|the memory card.
+1837@26df8|box|Checking the|memory card.|Do not remove it.
+12@304|warn|Checking the|memory card in slot 1.|Do not remove|the memory card.
+12@c1c|warn|Insert the memory card|with the system file|into slot 1.
+12@1524|warn|Insert the memory card|on which to create|the system file|into slot 1.
+12@1da4|warn|Loading the system file|from the memory card|in slot 1.|Do not remove|the memory card.
+12@28d4|warn|Could not load|the system file.
+12@2d94|warn|The data is corrupted.
+12@3068|warn|Save the system file|to the memory card|in slot 1?
+12@3760|warn|Saving the system file|to the memory card|in slot 1.|Do not remove|the memory card.
+12@4254|warn|Could not save|the system file.
+12@4718|warn|Insert the memory card|you used at startup.
+12@4d78|warn|Could not access|the memory card.
+12@51c8|warn|The system file records|the weapons and other|entries you can view|in the encyclopedia.
+12@5b30|warn|It also lets you use the|"Suspend Game" command,|which saves during the|action phase.
+12@6638|warn|And with a system file,|extras may be added|when you clear|the game...
+12@706c|warn|Suspend, Continue and|System Save only work|with the system file|used at startup.
+12@7bec|warn|Create the system file|on the memory card|in slot 1?|(Uses 3 blocks)
+12@8518|warn|Start the game without|creating a system file?
+12@8bcc|warn|Once the game starts, you|can't create a system file.|Is that all right?
+12@955c|warn|The memory card in slot 1|doesn't have enough|free space.|(3 blocks needed)
+12@9e28|warn|Creating the system file|on the memory card.|Do not remove|the memory card.
+12@a890|warn|From now on, keep the|memory card with the|system file in slot 1 and|it will be loaded|automatically.
+12@b6ec|warn|Could not create|the system file.
+12@bbcc|warn|The memory card in slot 1|is not formatted.|Format it?
+12@c5d8|warn|Formatting the|memory card in slot 1.|Do not remove|the memory card.
+12@cf2c|warn|Could not format.
+12@d250|warn|No memory card|in slot 1.
+12@d790|warn|There is suspend data|for the Federation disc.|Overwrite it?
+12@e094|warn|There is suspend data|for the Zeon disc.|Overwrite it?
+12@e998|warn|There is no system file|on the memory card|in slot 1.
+12@f08c|warn|Creating the system file.|Insert a memory card|into slot 1.|(Uses 3 blocks)
+12@fb1c|warn|Saving the suspend data|to the memory card|in slot 1.|Do not remove|the memory card.
+12@10548|warn|Could not save|the suspend data.
+12@10984|warn|Save the suspend data|to the memory card|in slot 1?
+12@11774|icon:20|First Time
+12@11978|icon:20|Go On
+12@11aac|icon:18|Cancel
+12@11c2c|icon:20|Finish
+12@11d48|icon:20|Next
+12@11e6c|warn|Yes
+12@11f2c|warn|No
+12@1201c|icon:26|About System File
+275@8d64|grad:4,0,56,12,14,0|Production
+275@10990|lab|Jupiter
+275@11e28|lab|Trade
+275@11d40|lab|Tot
+275@d318|pix|Sp
+275@d364|pix|Ar
+275@d3b0|pix|Wa
+275@d3fc|pix|Co
+275@d450|pix|Fo
+275@d4a4|pix|Mt
+275@d4f0|pix|De
+275@d53c|pix|La
+275@1518c|blank|
+284@445c|grad:4,0,78,12,1,6|Unit Positions
+284@4690|grad:4,0,78,12,1,6|Base Positions
+275@10aa8|lab|Side 6
+278@2624|lab|Fleet Rev.
+278@42bc|lab|Operation British
+278@4444|lab|Beijing
+278@4970|lab|Mass Prod. Plan
+278@4b90|lab|Luna II
+278@4db4|lab|Anti-fort. MS Dev.
+278@52ac|lab|1st
+278@5364|lab|2nd
+278@5420|lab|3rd
+284@51e0|lab|Delaz Fleet
+1752@6170|warn|The game resumes from|where you used [Suspend].|The suspend data will then|be lost.|Is that all right?
+278@4f4|grad:14,5,198,18,1,14|Special Plans
+2:140@7658|metal|Axis
+2:1879@73c4|line|O: OK    X: Cancel
+3:1657@27ecc|labr|Strategy Orders
+3:1657@280c0|labr|Data for Experts
+3:1657@2838c|labr|Data for Beginners
+3:1657@2866c|labr|Special Data
+3:1657@28a88|labr|Battle of Odessa
+3:1657@28cbc|labr|Assault on Solomon
+3:1657@28edc|labr|Space Fortress A Baoa Qu
+3:1657@291c4|labr|Menace of Zeon
+3:1657@293b4|labr|Develop Zeon Weapons!
+3:1657@2970c|labr|Defend Odessa
+3:1657@29954|labr|Defend Solomon
+3:1657@29b84|labr|Defend A Baoa Qu
+3:1657@29e38|labr|Fed. Menace
+3:1657@2a02c|labr|Develop Fed. Weapons!
+3:1657@2a380|labr|Evil Army
+3:1657@2a504|labr|Scirocco's Heart
+3:1657@2a704|labr|Terror! Mass Big Zams!
+3:1657@2aa00|labr|The Gyan Is a Fine Thing!
+3:1657@2acc0|labr|All Newtypes, Assemble!
+3:1657@2af90|labr|Gundam Heroes Unite!
+3:1657@2b258|labr|Soul of Zeon: Zaku
+3:1657@2b4dc|labr|Red and Pink War
+3:1657@2b6f4|labr|Operation Charm!
+3:1657@2b93c|labr|Total Dictator
+3:1657@2bc9c|labr|Federation
+3:1657@2be94|labr|Zeon
+3:1657@2c08c|labr|Titans (Jamitov)
+3:1657@2c340|labr|Titans (Scirocco)
+3:1657@2c5b4|labr|Zeon Reborn
+3:1657@2c7a0|labr|Legitimate Zeon
+3:1657@2c98c|labr|Neo Zeon
+3:1657@2cb5c|labr|A.E.U.G.
+3:1657@2cc30|labr|Delaz Fleet
+3:1657@2cdec|labr|Axis
+3:1657@2cf04|labr|Fed. Disc Special
+3:1657@2d1d4|labr|Zeon Disc Special
+3:1657@2d5f4|labr|Federation
+3:1657@2d7ec|labr|Zeon
+3:1657@2d9e4|labr|Titans (Jamitov)
+3:1657@2dc98|labr|Titans (Scirocco)
+3:1657@2df0c|labr|Zeon Reborn
+3:1657@2e0f8|labr|Legitimate Zeon
+3:1657@2e2e4|labr|Neo Zeon
+3:1657@2e4b4|labr|A.E.U.G.
+3:1657@2e588|labr|Delaz Fleet
+3:1657@2e744|labr|Axis
+3:1657@2e85c|labr|Fed. Disc Special
+3:1657@2eb2c|labr|Zeon Disc Special
+3:1657@2eec4|labr|Super System File
+3:1657@2f150|labr|Beginner Quiz Prize
+3:1657@2f464|labr|Intermediate Quiz Prize
+3:1657@2f778|labr|Advanced Quiz Prize
+3:1657@278e4|metal|Special Save Data
+3:1750@37c|labr|Battle Events
+3:1750@53c|labr|Special Events
+3:1750@cc0|labr|All Voices
+3:1750@6f4|metal|All Voices
+3:1750@2b9e4|box|Wrong disc.|Please insert|Blood of Zeon, Disc 1.
+3:1750@2ec18|box|Voice playback will end.|Is that all right?
+3:1750@35bd4|box|Wrong disc.|Please insert the|Strategy Guide disc.
+3:1750@38e08|box|Checking the disc.
+3:1750@3ae84|box|To hear all the voices, you need|Blood of Zeon, Disc 1.|Is it ready?
+3:1751@262f4|metal|Movies
+3:1751@265b4|labr|Zeon Mode Guide
+3:1751@26898|labr|Federation Speed Clear
+3:1751@26bc8|labr|News: G GENERATION-F
+3:1752@2634c|metal|Graphic Gallery
+3:1752@267b0|labr|Preorder Poster
+3:1752@26a1c|labr|In-Store Poster
+3:1752@26c48|labr|Magazine Ad CG
+3:1752@26ea0|labr|Game Show Panel
+3:1752@27144|labr|Zaku Army
+3:1752@272a0|labr|White Base Team
+3:1752@27494|labr|Special Disc CG (Fed.)
+3:1752@27810|labr|Special Disc CG (Zeon)
+3:1781@509c0|labr|Special Save Data
+3:1781@50ca4|labr|Blood of Zeon Quiz
+3:1781@50f4c|labr|Timeline
+3:1781@510c4|labr|All Voices
+3:1781@51294|labr|Graphic Gallery
+3:1781@514f8|labr|Movies
+3:1781@5168c|labr|(Extra) Gundam Puzzle
+3:10@2abb8|lab|Beginner
+3:10@2ad64|lab|Intermed.
+3:10@2aef8|lab|Advanced
+3:11@141ac|metal|Correct
+3:11@144f0|metal|Average Time
+3:11@14ca8|metal|s
+3:1661@2c|box|There is no memory card|in slot 1.
+3:1662@2c|box|The data is corrupted.
+3:1663@2c|box|Could not read the data.
+3:1664@2c|text:10,32,242,98|Loading data.|Do not remove the memory card|from slot 1.
+3:1665@2c|box|Checking the memory card.|Do not remove the memory card|from slot 1.
+3:1666@2c|box|The memory card in slot 1|is not formatted.
+3:1667@2c|box|There is no data.
+3:1668@2c|box|Load Blood of Zeon save data|from the memory card in slot 1.|Is it ready?
+3:1669@2c|box|There is no memory card|in slot 1.
+3:1670@2c|box|Could not access|the memory card.
+3:1671@2c|box|The memory card in slot 1|is not formatted.|Format it?
+3:1672@2c|box|Not enough free space.
+3:1673@2c|box|Could not write the data.
+3:1674@2c|text:10,32,242,98|Saving data.|Do not remove the memory card|from slot 1.
+3:1675@2c|box|The data will be saved.|Is that all right?
+3:1676@2c|box|The data will be overwritten.|Is that all right?
+3:1677@2c|box|Formatting.|Do not remove the memory card|from slot 1.
+3:1678@2c|box|Checking the memory card.|Do not remove the memory card|from slot 1.
+3:1679@2c|box|Save the data to the memory card|in slot 1.|Is it ready?
+3:1680@2c|box|Save the system file to the|memory card in slot 1.|Is that all right?
+3:1681@2c|box|The memory card in slot 1 already has a|Blood of Zeon system file.|Overwriting it will erase the old data.|Overwrite it anyway?
+3:1682@2c|box|The data was saved to the|memory card in slot 1.|Load it in the main game,|Blood of Zeon, and enjoy!
+3:1748@2c|box|Saving data.|Do not remove the memory card|from slot 1.
+3:1750@27400|box|The voices recorded in|Blood of Zeon will be played.|Please replace the|Strategy Guide disc with|Blood of Zeon, Disc 1.
+3:1750@315f0|box|Voice playback will end.|Returning to the main menu.|Please replace|Blood of Zeon, Disc 1|with the Strategy Guide disc.
+3:1658@60|grad:42,14,122,27,6,14|About the Movie
+3:1658@60|grad:29,213,56,225,4,14|OK
+3:1658@60|grad:116,213,146,225,5,14|<Back
+3:1659@60|grad:42,14,122,27,6,14|About the Art
+3:1659@60|grad:29,213,56,225,4,14|OK
+3:1659@60|grad:116,213,146,225,5,14|<Back
+3:1660@60|grad:42,14,122,27,6,14|Strategy Orders
+3:1660@60|grad:29,213,56,225,4,14|OK
+3:1660@60|grad:116,213,146,225,5,14|<Back
+3:1750@3e898|grad:42,14,122,27,6,14|About the Events
+3:1750@3e898|grad:29,213,56,225,4,14|OK
+3:1750@3e898|grad:116,213,146,225,5,14|<Back
+3:1750@3e898|text:4,31,150,206|Plays the battle event voices recorded in Blood of Zeon.
+3:1750@431c8|grad:42,14,122,27,6,14|About the Events
+3:1750@431c8|grad:29,213,56,225,4,14|OK
+3:1750@431c8|grad:116,213,146,225,5,14|<Back
+3:1750@431c8|text:4,31,150,206|Plays the special event voices recorded in Blood of Zeon.
+3:1750@47af8|grad:42,14,122,27,6,14|Controls
+3:1750@47af8|grad:29,213,56,225,4,14|Play
+3:1750@47af8|grad:116,213,146,225,5,14|<Back
+3:1750@47af8|text:4,31,150,206|- Up / Down: choose a character||- Left / Right: change the type of line||- L1 / R1: turn the page||- O button: play the voice
+3:1750@4c428|grad:42,14,122,27,6,14|Controls
+3:1750@4c428|grad:29,213,56,225,4,14|Play
+3:1750@4c428|grad:116,213,146,225,5,14|<Back
+3:1750@4c428|text:4,31,150,206|- Up / Down: choose a special event||- L1 / R1: turn the page||- O button: play the voice
+3:1762@27878|grad:104,1,143,16,2,14|>Time
+3:1762@27d98|grad:0,1,40,16,2,14|<line
+284@3d14|pad|Select|Back|Switch
+1837@1f708|text:9,23,185,68|Saving the data. Do not|remove the memory card.

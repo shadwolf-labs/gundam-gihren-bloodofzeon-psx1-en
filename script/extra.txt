@@ -1,0 +1,88 @@
+# file@place|English: text lines with characters the reader did not know
+3741@188|Choose a command.  [START: Help]
+3742@4a84|Front stalls; Federation strikes back
+3742@6ac4|Gihren addresses the whole Earth
+3742@73a0|Zeon uses a nuke in the Odessa battle
+3742@8d0c|Solar System weapon completed
+3742@a8fc|Gihren vows to fight to the end
+3742@ae98|Degwin confined; Gihren takes full power
+3742@c458|Magnetic Coating put into use
+3742@d554|Emergency draft
+3743@60e0|Gihren executed; Zeon remnants stir
+3743@a1f0|30 Bunch Incident; all residents dead
+3743@b138|A.E.U.G. offers the Federation help
+3744@7020|Trojan Horse destroys Gadem's supply unit
+3744@acec|M'Quve uses a nuke without permission
+3744@f594|Astaroth spread; Earth's crops suffer
+3745@a028|Axis begins aid to the Zeon homeland
+3745@a5a0|Axis leader Maharaja Karn dies
+3826@3f8|Ryo Horikawa
+3855@50c|Katsuhisa Hoki
+3887@42c|Yoshiharu Yamada
+3:1683@2c|^Data that recreates the state of the war as in the original story, plus many unique situations you would never see in normal play.
+3:1684@2c|^"Even VERY EASY is too hard!" This ultra-easy data was made especially for you. Use its abundant funds and resources to make your dream of uniting the Universal Century come true.
+3:1685@2c|^"Even VERY HARD is too easy!" This ultra-hard data was made especially for you. Beat it with all the strategy you have honed in Blood of Zeon.
+3:1686@2c|Special data for enjoying Blood of Zeon to the very last drop. Includes a system file that lets you choose every mode.||* Clear the Blood of Zeon Quiz to get even better data!
+3:1687@2c|Retake Odessa and lead the Federation to victory!||[About]|Recreates the balance of power at the time of the Odessa operation. Use the Federation's numbers to defeat the Zeon mobile suits at the Odessa base.
+3:1688@2c|Capture Solomon and lead the Federation to victory!||[About]|Recreates the balance of power at the battle of Solomon. Defeat the Zeon elite led by Vice Admiral Dozle.
+3:1689@2c|Capture A Baoa Qu and lead the Federation to victory!||[About]|Recreates the balance of power at the battle of A Baoa Qu. Defeat the elite forces commanded by Gihren himself.
+3:1690@2c|Overturn crushing odds and lead the Federation to victory!||[About]|Hard data in which the Federation holds only Jaburo. Stand up to the approaching menace of Zeon.
+3:1691@2c|Develop Zeon weapons and lead the Federation to victory!||[About]|Special data in which the Develop command cannot raise your tech levels. Use intelligence and diplomacy to clear Part 1.
+3:1692@2c|Hold Odessa and stop the Federation's counterattack!||[About]|The Odessa operation's balance of power, seen from the Zeon side. Withstand the Federation's numbers and defend Odessa.
+3:1693@2c|Hold Solomon and stop the Federation's counterattack!||[About]|The battle of Solomon's balance of power, seen from the Zeon side. Command Vice Admiral Dozle's garrison and defend Solomon.
+3:1694@2c|Hold A Baoa Qu and stop the Federation's invasion!||[About]|The battle of A Baoa Qu's balance of power, seen from the Zeon side. Defend A Baoa Qu.
+3:1695@2c|Overturn crushing odds and lead Zeon to victory!||[About]|Hard data in which Zeon holds only Side 3. Stand up to the approaching menace of the Federation.
+3:1696@2c|Develop Federation weapons and lead Zeon to victory!||[About]|Special data in which the Develop command cannot raise your tech levels. Use intelligence and diplomacy to clear Part 1.
+3:1697@2c|Lead the evil army and conquer the Earth Sphere!||[About]|Unite the Earth Sphere with the evil army gathered under Jamitov.
+3:1698@2c|Conquer the Earth Sphere for the women who will rule the next age!||[About]|Unite the Earth Sphere with the female characters led by Scirocco.
+3:1699@2c|Clear Zeon Reborn mode with Big Zam units only!||[About]|Only Big Zams and conventional weapons can be produced. Lead Zeon Reborn to victory.
+3:1700@2c|Clear Legitimate Zeon mode with Gyan units only!||[About]|Unite the Earth Sphere with the Gyan corps led by M'Quve. Only Gyan-type mobile suits and conventional weapons can be produced.
+3:1701@2c|Clear Neo Zeon mode with Newtypes only!||[About]|Unite the Earth Sphere with every Newtype and Cyber Newtype.|(* except Revil)
+3:1702@2c|Clear A.E.U.G. mode with main characters only!||[About]|Use the abilities of the heroes and heroines gathered in the A.E.U.G. to bring peace back to the Earth Sphere.
+3:1703@2c|Clear Delaz Fleet mode with Zaku units only!||[About]|Only Zakus, the symbol of Zeon, and conventional weapons can be produced. Lead the Delaz Fleet to victory.
+3:1704@2c|Clear Axis mode with Char's custom machines only!||[About]|Unite the Earth Sphere with Char and his corps of custom machines. Only Char's customs and conventional weapons can be produced.
+3:1705@2c|Clear the Federation Disc Special with the power of lovers!||[About]|Work the men who came to Axis out of love for the heroines of the women's army, and unite the Earth Sphere.
+3:1706@2c|Clear the Zeon Disc Special with Gihren alone!||[About]|Unite the Earth Sphere with an army of Gihrens only, the perfect dictatorship.
+3:1707@2c|Ultra-easy data for Federation mode. Funds, resources and tech levels are set easier than in normal play.
+3:1708@2c|Ultra-easy data for Zeon mode. Funds, resources and tech levels are set easier than in normal play.
+3:1709@2c|Ultra-easy data for Titans mode. Funds, resources and tech levels are set easier than in normal play.
+3:1711@2c|Ultra-easy data for Zeon Reborn mode. Funds, resources and tech levels are set easier than in normal play.
+3:1712@2c|Ultra-easy data for Legitimate Zeon mode. Funds, resources and tech levels are set easier than in normal play.
+3:1713@2c|Ultra-easy data for Neo Zeon mode. Funds, resources and tech levels are set easier than in normal play.
+3:1714@2c|Ultra-easy data for A.E.U.G. mode. Funds, resources and tech levels are set easier than in normal play.
+3:1715@2c|Ultra-easy data for Delaz Fleet mode. Funds, resources and tech levels are set easier than in normal play.
+3:1716@2c|Ultra-easy data for Axis mode. Funds, resources and tech levels are set easier than in normal play.
+3:1717@2c|Ultra-easy data for the Fed. Disc Special. Funds, resources and tech levels are set easier than in normal play.
+3:1718@2c|Ultra-easy data for the Zeon Disc Special. Funds, resources and tech levels are set easier than in normal play.
+3:1719@2c|Ultra-hard data for Federation mode. Funds, resources and tech levels are set harder than in normal play.
+3:1720@2c|Ultra-hard data for Zeon mode. Funds, resources and tech levels are set harder than in normal play.
+3:1721@2c|Ultra-hard data for Titans mode. Funds, resources and tech levels are set harder than in normal play.
+3:1723@2c|Ultra-hard data for Zeon Reborn mode. Funds, resources and tech levels are set harder than in normal play.
+3:1724@2c|Ultra-hard data for Legitimate Zeon mode. Funds, resources and tech levels are set harder than in normal play.
+3:1725@2c|Ultra-hard data for Neo Zeon mode. Funds, resources and tech levels are set harder than in normal play.
+3:1726@2c|Ultra-hard data for A.E.U.G. mode. Funds, resources and tech levels are set harder than in normal play.
+3:1727@2c|Ultra-hard data for Delaz Fleet mode. Funds, resources and tech levels are set harder than in normal play.
+3:1728@2c|Ultra-hard data for Axis mode. Funds, resources and tech levels are set harder than in normal play.
+3:1729@2c|Ultra-hard data for the Fed. Disc Special. Funds, resources and tech levels are set harder than in normal play.
+3:1730@2c|Ultra-hard data for the Zeon Disc Special. Funds, resources and tech levels are set harder than in normal play.
+3:1731@2c|A system file that lets you play every hidden mode. Use it to master Blood of Zeon.||[Features]|- All modes|- All difficulty levels
+3:1732@2c|Congratulations on clearing the Beginner quiz! Enjoy the game even more with this system file.||[Features]|- All modes|- All difficulty levels|- All movies
+3:1733@2c|Congratulations on clearing the Intermediate quiz! Enjoy the game even more with this system file.||[Features]|- All modes|- All difficulty levels|- All movies|- All characters
+3:1734@2c|Congratulations on clearing the Advanced quiz! Enjoy the game even more with this system file.||[Features]|- All modes|- All difficulty levels|- All movies|- All characters|- All mechanics
+3:1735@2c|~The poster given away with preorders of Blood of Zeon. Also used on the cover of the manual. Art by Yoshikazu Yasuhiko.
+3:1736@2c|~The in-store poster for Blood of Zeon. It combines art by Yoshikazu Yasuhiko with CG by the development staff.
+3:1737@2c|~A CG for Blood of Zeon ads, made up of CG from the game and cels from the anime.
+3:1738@2c|~The panel used when Blood of Zeon was first shown at the Game Show. Art by Hirotoshi Sano.
+3:1739@2c|~The CG part of the in-store poster.
+3:1740@2c|~A CG made by the development staff for the cover of a game magazine.
+3:1741@2c|~The title screen made for the Kodansha special disc. The Zaku wreck at the bottom has become Char's Zaku.
+3:1742@2c|~The title screen made for the Kodansha special disc. The Zaku at the lower left has become Garma's Zaku.
+3:1743@2c|How to win in Federation mode. Let this movie help you put a stop to Gihren's ambition.
+3:1744@2c|How to win in Zeon mode, up to Odessa. Let this movie help you make Gihren's ambition come true.
+3:1745@2c|How to clear Federation mode fast. Use this movie and try for a record.
+3:1746@2c|How to clear Zeon mode fast. Use this movie and try for a record.
+3:1747@2c|The new game everyone is waiting for! CG footage of G GENERATION-F, brought to you ahead of its release.
+3:277@1b6c|x x x
+3:853@104c|Feet
+3:233@21ec|Encounter
+3:804@16bc|Lakeside

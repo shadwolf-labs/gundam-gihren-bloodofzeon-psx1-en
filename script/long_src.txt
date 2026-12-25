@@ -1,0 +1,22 @@
+1:3741@64c=Select an army with L1 / R1.;1:3741@582c=To enter a neutral area, you need;1:3741@6260=Select units. (You can choose several.);1:3741@6ce8=Set this area as the destination.
+1:3741@750c=Set an enemy-held area as the destination.;1:3741@7b60=Set a neutral area as the destination.;1:3741@8128=Set a contested area as the destination.;1:3741@8b90=Launch the selected units into space.
+1:3741@963c=Send the selected units down to Earth.;1:3741@b04c=You can have up to 200 units.;1:3741@cf6c=Dismiss this character?;1:3741@d448=Promote this character?;1:3741@10e90=Select the area to request an attack on.
+1:3741@13fdc=Change the message speed.;1:3741@15414=Leave the action phase to the computer.;1:3741@15f04=Checking the memory card.;1:3741@16378=Saving the system data.
+1:3742@1de4=Gen. Revil killed by the Solar Ray;1:3742@57a0=Zeon special forces attack Side 7;1:3742@6110=White Base fights Garma's ground forces;1:3742@7d2c=Zeon begins its drop on Jaburo
+1:3742@826c=White Base joins the 13th Independent Unit;1:3742@8790=13th Independent Unit fights near Side 6;1:3742@b428=Zeon launches the 2nd Operation British;1:3742@b9b4=Zeon sends Newtypes into combat
+1:3742@f19c=08th MS Team wiped out by enemy MA;1:3742@f77c=Jaburo attacked by a new enemy MA;1:3742@fd00=NT Institute creates a Cyber Newtype;1:3742@116dc=GM Command (Ground) completed;1:3742@11c60=GM Command (Space) completed
+1:3742@1700c=Gundam NT-1 Alex completed;1:3742@192d4=Blue Destiny Unit 1 completed;1:3742@1975c=Blue Destiny Unit 2 completed;1:3742@19bf0=Blue Destiny Unit 3 completed;1:3742@1a084=Prototype No. 1 Zephyranthes completed
+1:3742@1a5c4=Prototype No. 1 Full Burnern completed;1:3742@1af84=Prototype No. 3 Dendrobium completed;1:3742@23e7c=Psycommu High Mob. Zaku completed;1:3742@28dac=Gelgoog Marine (Commander) completed
+1:3742@2f6e8=Big Zam (Zabi Family) completed;1:3743@4afc=The Titans stage a military coup;1:3743@4fb4=Zeon invades Earth once more;1:3743@5578=Zeon remnants rescue Gihren Zabi;1:3743@69d0=Axis announces its return to the Earth Sphere
+1:3743@932c=Op. Stardust succeeds, Jaburo devastated;1:3743@9d44=The A.E.U.G. forms against the Titans;1:3743@a72c=A.E.U.G. more active after 30 Bunch;1:3743@ac68=Titans military coup breaks out
+1:3743@bfbc=The A.E.U.G. seizes the Gundam Mk-II;1:3743@c784=Augusta Inst. develops a Cyber Newtype;1:3743@d07c=Murasame Inst. develops a Cyber Newtype;1:3743@d628=Scirocco stages a military coup
+1:3743@f288=Gryps 2 captured, Titans beaten;1:3743@fbb4=Scirocco's military coup is stopped;1:3743@10cac=La Vie en Rose captured, A.E.U.G. beaten;1:3743@11490=Garden of Thorns taken, Delaz Fleet beaten
+1:3744@8b88=Ral's unit lost against the Trojan Horse;1:3744@b8f4=Degwin negotiates peace on his own;1:3744@d17c=Op. Rubicon succeeds, new enemy MS taken;1:3744@d6f0=Op. Rubicon succeeds, Cyclops Team lost
+1:3744@ef5c=Federation MS team stops Apsalus plan;1:3745@7c58=No. 2 hits naval review, fleet destroyed;1:3745@8354=Op. Stardust succeeds, colony hits Earth;1:3745@eee4=New York captured, Zeon Reborn beaten
+1:3931@6c=Cyber Newtype 001 (Leila Raymond);1:3937@48=GM Command (Colony);1:3957@48=Guncannon: Spray Missiles;1:3973@48=Early GM: Rocket Launcher;1:3975@48=Early Gundam: Rocket Launcher;1:3976@48=Early Gundam: Long Rifle
+1:3983@48=Gundam GP01 Zephyranthes;1:3984@48=Gundam GP01 Full Burnern;1:3986@48=Gundam GP03 Dendrobium;1:3991@48=Gundam Mk-II: Beam Rifle;1:3992@48=Gundam Mk-II: Hyper Bazooka;1:3993@48=Mk-II Defenser (Titans)
+1:3994@48=Gundam Mk-II (A.E.U.G.): Beam Rifle;1:3995@48=Gundam Mk-II (A.E.U.G.): Hyper Bazooka;1:3996@48=Mk-II Defenser (A.E.U.G.);1:3998@48=Rick Dias (Quattro's);1:4042@48=Hizack (Federation): M. Gun
+1:4043@48=Hizack (Federation): Beam Rifle;1:4045@48=Hizack Custom (Federation);1:4054@48=High Mob. Zaku (S. Matsunaga's);1:4060@48=High Mob. Zaku (J. Ridden's);1:4087@48=Gelgoog Initial Prod. (Char's)
+1:4088@48=Gelgoog Initial Prod. (A. Gato's);1:4089@48=Gelgoog Initial Prod. (Ramba Ral's);1:4092@48=High Mob. Gelgoog (J. Ridden's);1:4093@48=High Mob. Gelgoog (S. Matsunaga's);1:4094@48=High Mob. Gelgoog (Black Tri-Stars)
+1:4107@48=High Mob. Gyan (J. Ridden's);1:4108@48=High Mob. Gyan (S. Matsunaga's);1:4109@48=High Mob. Gyan (Black Tri-Stars);1:4111@48=Xamel (Melsa Un Kanone)
+1:3741@b638=Funds:{96}Resources:{208};1:3741@ebdc=In{36}turn(s) development will finish.;1:3741@f0d8=Shorten project to{116}turn(s).;1:3741@ff14=Destination set. Arrival in turns:{256}
