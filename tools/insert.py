@@ -268,9 +268,10 @@ if __name__ == '__main__':
     if len(sys.argv) < 4:
         import smallnames
         o, r = smallnames.make(k, lambda f: new[f] if f in new else open('work/u%d/%04d.bin' % (k, f), 'rb').read()); new.update(o); log += r
-        import moviesubs, phases
+        import moviesubs, phases, wipe
         new.update(phases.make(k, lambda f: open('work/u%d/%04d.bin' % (k, f), 'rb').read()))
         new.update(moviesubs.make(k, lambda f: new[f] if f in new else open('work/u%d/%04d.bin' % (k, f), 'rb').read()))
+        new.update(wipe.make(k, lambda f: new[f] if f in new else open('work/u%d/%04d.bin' % (k, f), 'rb').read()))
     pickle.dump(new, open('work/new_%d.pkl' % k, 'wb'))
     open('work/insert_%d.log' % k, 'w', encoding='utf-8').write('\n'.join(map(str, log)))
     c = collections.Counter(re.split(r'[:\d]', str(x[1]))[0] for x in log)

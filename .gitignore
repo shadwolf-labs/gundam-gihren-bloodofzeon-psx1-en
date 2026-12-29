@@ -32,3 +32,4 @@ __pycache__/
 /docs/translation_brief.md
 /tools/redux/plans/*
 !/tools/redux/plans/press.lua
+!/tools/redux/plans/wipe.lua

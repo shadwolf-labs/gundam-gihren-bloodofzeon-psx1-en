@@ -25,3 +25,4 @@ Decisions about the translation, each with how to reverse it where that is not o
 - 2026-12-25 USER: the title screen logo is to be in English (replaces the earlier "keep the logo art" for this game). "MOBILE SUIT GUNDAM: GIHREN'S AMBITION / BLOOD OF ZEON", disc 3 also "STRATEGY GUIDE" in gold (tools/logo.py). Reverse: drop logo.draw in tools/insert.py.
 - 2026-12-25 USER: GitHub names: `gundam-gihren-bloodofzeon-psx1-en` (Discs 1 + 2) and `gundam-gihren-bloodofzeon-guide-psx1-en` (guide disc).
 - 2026-12-25 Release patches are made from discs packed with `sd0.repack` (the original's packed bytes are kept wherever the contents are the same). Reverse: sd0.pack in tools/build_disc.py packall.
+- 2026-12-29 USER: dialogue text slides in smoothly, as in Axis V 1.1 (the user saw it there and asked for the same here). Reverse: take wipe.make out of tools/insert.py. The guide disc got it as well (its voice list uses the same message box).

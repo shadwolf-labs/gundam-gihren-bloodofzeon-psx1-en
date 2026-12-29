@@ -105,3 +105,14 @@
   all its pieces still unpack to the right bytes there (copies reach back into the new contents, so each piece is checked). Only the gaps are packed anew, in whole groups. Every result is unpacked and compared.
 - Packing the changed files afresh made release patches of 75 MB per disc, nearly all of it the game's own pictures in other packed bytes. Now: disc 1 122 of 134 MB of packed bytes are the original's own.
   What stays in the patch: about 12 MB of newly packed data plus the sector check codes (about 280 bytes for each of some 66,000 changed sectors). Movies, sound and Track 2 are byte-identical.
+
+## Dialogue reveal and the smooth text (2026-12-29, tools/wipe.py)
+- The same code stands in program files 4-9 (disc 2: 131-136, loaded at 0x8006AC00) and in file 8 of disc 3 (0x80062000); only addresses differ. In file 5: 0x80077A38 makes the sprites of all blocks anew for every frame
+  (16 x 16 sprites, 16 bytes each, from the frame's drawing memory: 0x800164CC, 44,760 bytes, about 12,800 used), 0x80077BDC counts, 0x80079EA0 puts the shown blocks into the drawing list (0x800164F0, layer 0x6A).
+- State (file 5: 0x800DB650; file 4: 0x80108938; 6: 0x800B0990; 7: 0x800C6748; 8: 0x800C40A8; 9: 0x800DEC50): +0 frames since the last block, +4 first block on screen, +6 shown, +8 lines scrolled,
+  +A 1 running / 2 waits for the button / 3 done / 4 at the end; +30 sprite pointers; -2C frames per block, -2A blocks in all.
+- Speed: with voice 2 x lip-sync length // blocks (so a message lasts as long as in Japanese); without voice 1 / 6 / 11 frames a block by the setting 0x801FCF47 (voice setting 0x801FCF46). English has fewer blocks (median 20 for 25).
+- One Japanese letter = one block, but about three English ones: v1.0 showed cut letters in jerks. Now the next block is drawn too, 16 x elapsed / wait dots wide, as a free-size sprite (0x64, 20 bytes).
+  The code fits in the old routines' own room (420 + 204 bytes), because the sprite routine is written shorter.
+- Test: tools/redux/plans/wipe.lua + work/wrun.sh OUT STATE DISC PROGRAM old|new|disc KEYS FROM END EVERY, then work/wcmp.py OLD NEW: both runs must keep the same time and differ only inside one block.
+  Clean state just before the first conversation of disc 1, made with the 1.1 disc: captures/st1. Movies are skipped in tests by setting the watched list 0x801FD2A6 (47 bytes) to 1.
