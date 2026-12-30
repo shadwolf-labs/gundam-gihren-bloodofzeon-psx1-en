@@ -26,3 +26,4 @@ Decisions about the translation, each with how to reverse it where that is not o
 - 2026-12-25 USER: GitHub names: `gundam-gihren-bloodofzeon-psx1-en` (Discs 1 + 2) and `gundam-gihren-bloodofzeon-guide-psx1-en` (guide disc).
 - 2026-12-25 Release patches are made from discs packed with `sd0.repack` (the original's packed bytes are kept wherever the contents are the same). Reverse: sd0.pack in tools/build_disc.py packall.
 - 2026-12-29 USER: dialogue text slides in smoothly, as in Axis V 1.1 (the user saw it there and asked for the same here). Reverse: take wipe.make out of tools/insert.py. The guide disc got it as well (its voice list uses the same message box).
+- 2026-12-29 USER: the guide disc (攻略指令書) is called "Strategy Instructions", as on the PS2 (replaces "Strategy Guide"; the original has no English name). Title screen, three disc messages, patch name. "Strategy Guide" / "Append Disc" only under "Also known as". Reverse: GOLD in tools/logo.py, script/ui.txt.

@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import container, ptnset
-SMALL, BIG, GOLD = "MOBILE SUIT GUNDAM: GIHREN'S AMBITION", 'BLOOD OF ZEON', 'STRATEGY GUIDE'
+SMALL, BIG, GOLD = "MOBILE SUIT GUNDAM: GIHREN'S AMBITION", 'BLOOD OF ZEON', 'STRATEGY INSTRUCTIONS'
 S = 6                                             # drawn this many times larger, then brought down
 SERIF, SANS = 'C:/Windows/Fonts/georgiab.ttf', 'C:/Windows/Fonts/bahnschrift.ttf'
 SILVER = ((0, 150), (.18, 175), (.28, 232), (.46, 255), (.52, 205), (.60, 150), (.80, 105), (1, 78))
@@ -66,7 +66,7 @@ def silver(W, H):
 
 
 def gold(W, H):
-    m = words(GOLD, 30, 24, .12, 1, 1.2, 7); m = m.resize(((W - 8) * S, 27 * S), Image.LANCZOS); return metal(W, H, m, 4, 6, YELLOW, (240, 190, 120), (1, .86, .42))
+    m = words(GOLD, 30, 25, .12, 1, 2.4, 10); m = m.resize(((W - 8) * S, 31 * S), Image.LANCZOS); return metal(W, H, m, 4, 4, YELLOW, (240, 190, 120), (1, .86, .42))
 
 
 def index(col, al, pal, blue=0):

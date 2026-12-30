@@ -14,3 +14,4 @@ forms of address are in docs/translation_brief.md. Merged 2026-12-25 with the gl
 | サウス・バニング / エイパー・シナプス / シーマ・ガラハウ | South Burning / Eiphar Synapse / Cima Garahau | official Stardust Memory names |
 | ユウ・カジマ / ニムバス・シュターゼン / クルスト | Yuu Kajima / Nimbus Schterzen / Kurst | Blue Destiny |
 | ギニアス / アイナ・サハリン | Ginias / Aina Sahalin | 08th MS Team |
+| 攻略指令書 (guide disc) | Strategy Instructions | user 2026-12-29, same as the PS2 one |

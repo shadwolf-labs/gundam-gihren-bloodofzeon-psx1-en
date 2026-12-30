@@ -484,7 +484,7 @@
 3:1750@6f4|metal|All Voices
 3:1750@2b9e4|box|Wrong disc.|Please insert|Blood of Zeon, Disc 1.
 3:1750@2ec18|box|Voice playback will end.|Is that all right?
-3:1750@35bd4|box|Wrong disc.|Please insert the|Strategy Guide disc.
+3:1750@35bd4|box|Wrong disc.|Please insert the|Strategy Instructions|disc.
 3:1750@38e08|box|Checking the disc.
 3:1750@3ae84|box|To hear all the voices, you need|Blood of Zeon, Disc 1.|Is it ready?
 3:1751@262f4|metal|Movies
@@ -536,8 +536,8 @@
 3:1681@2c|box|The memory card in slot 1 already has a|Blood of Zeon system file.|Overwriting it will erase the old data.|Overwrite it anyway?
 3:1682@2c|box|The data was saved to the|memory card in slot 1.|Load it in the main game,|Blood of Zeon, and enjoy!
 3:1748@2c|box|Saving data.|Do not remove the memory card|from slot 1.
-3:1750@27400|box|The voices recorded in|Blood of Zeon will be played.|Please replace the|Strategy Guide disc with|Blood of Zeon, Disc 1.
-3:1750@315f0|box|Voice playback will end.|Returning to the main menu.|Please replace|Blood of Zeon, Disc 1|with the Strategy Guide disc.
+3:1750@27400|box|The voices recorded in|Blood of Zeon will be played.|Please replace the Strategy|Instructions disc with|Blood of Zeon, Disc 1.
+3:1750@315f0|box|Voice playback will end.|Returning to the main menu.|Please replace|Blood of Zeon, Disc 1|with the Strategy|Instructions disc.
 3:1658@60|grad:42,14,122,27,6,14|About the Movie
 3:1658@60|grad:29,213,56,225,4,14|OK
 3:1658@60|grad:116,213,146,225,5,14|<Back

@@ -4,6 +4,9 @@ An English fan translation of *Kidou Senshi Gundam: Gihren no Yabou – Zeon no 
 (機動戦士ガンダム ギレンの野望 ジオンの系譜, Bandai, 2000) for the Sony PlayStation, by **shadwolf-labs**.
 Both discs are translated: Disc 1 (Earth Federation) and Disc 2 (Zeon).
 
+The companion disc in English: [Strategy Instructions](https://github.com/shadwolf-labs/gundam-gihren-bloodofzeon-guide-psx1-en)
+(*Kouryaku Shireisho*: special save data, quiz, voice list and movies).
+
 **Also known as:** Gihren's Greed: Blood of Zeon, Gihren no Yabou: Zeon no Keifu. **Platform:** PlayStation (PS1 / PSX).
 
 **Current version: 1.1** (29 December 2026). Download it from [Releases](../../releases/latest).

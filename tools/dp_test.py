@@ -17,7 +17,7 @@ def tops(pid):
 def kids(h):
     o = []; u.EnumChildWindows(h, CB(lambda c, l: (o.append(c), True)[1]), 0); return o
 work = os.path.join(paths.ROOT, "work", "dp%d" % K); os.makedirs(work, exist_ok=True)
-copy = os.path.join(work, "copy.bin"); shutil.copyfile(paths.BINS[K], copy); os.chmod(copy, 0o644); patch = glob.glob(glob.escape(os.path.join(paths.ROOT, "release")) + "/*%s*.%s.xdelta" % ({1: "Disc.1", 2: "Disc.2", 3: "Guide"}[K], V))[0]
+copy = os.path.join(work, "copy.bin"); shutil.copyfile(paths.BINS[K], copy); os.chmod(copy, 0o644); patch = glob.glob(glob.escape(os.path.join(paths.ROOT, "release")) + "/*%s*.%s.xdelta" % ({1: "Disc.1", 2: "Disc.2", 3: "Strategy.Instructions"}[K], V))[0]
 p = subprocess.Popen([r"D:\Claude\Delta Patcher\DeltaPatcher.exe"], cwd=work)
 try:
     for _ in range(40):

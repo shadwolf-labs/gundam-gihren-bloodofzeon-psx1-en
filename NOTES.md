@@ -71,13 +71,14 @@
 - Voice = ENDING.XA, 16 channels (mono 18.9 kHz), table {name, channel} at +0x14528, two endings per channel pair. It reads the scrolling text, so it needs no subtitles.
 - Track 2 of both game discs = CD audio, 70 / 75 s, the usual warning for ordinary CD players; not used by the game (to be confirmed by listening / speech model).
 
-## Disc 3, Strategy Guide disc (2026-12-25)
+## Disc 3, Strategy Instructions disc (2026-12-25)
 - Programs: 1-11, movie player = file 4, voice list = file 8 (423 names reached through pointers), all at 0x80062000. Small font = file 1749. Big pictures: 1749-1849.
 - Quiz = files 12-1179 and results 1505-1567: MRG {question TX 240 wide, 4 answers TX, palette, tail [lines, cells of line 1, ...]}; 16x16 cells taken one after another, 15 a row;
   up to 16 cells a line (10 beside a picture), 4 lines, 60 cells; answers up to 224 wide (tools/quiz.py). Puzzle pages 1831-1848 and rules 1849 = MP16 maps (tools/disc3.py).
 - "All Voices" asks for Disc 1 (opens \SLPS_025.70;1) and plays from there; tested with our Disc 1: it follows Disc 1's own index. (Test without a real lid: set byte 0x800435E4 to 0x7F so the
   library reads the new directory; without that the original Disc 1 is "wrong" too.)
 - tools/credit.py: "Translation by shadwolf-labs" under the copyright line of all three title screens.
+- A flash of scrambled graphics (about 25 frames) before a movie started from its Movies menu is in the original disc too.
 
 ## Save names (tools/savenames.py)
 - Names in the PlayStation's own memory card screen = Shift-JIS text in the main program (SLPS): prefix at file +0x32A4C (14 letters' bytes), 64-byte slots from +0x33F74; built as prefix + name + turn "TURN No:" n.
