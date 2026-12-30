@@ -69,6 +69,23 @@ def gold(W, H):
     m = words(GOLD, 30, 25, .12, 1, 2.4, 10); m = m.resize(((W - 8) * S, 31 * S), Image.LANCZOS); return metal(W, H, m, 4, 4, YELLOW, (240, 190, 120), (1, .86, .42))
 
 
+GILT = ((0, (255, 206, 60)), (.30, (255, 236, 130)), (.52, (255, 255, 236)), (.66, (255, 240, 150)), (1, (226, 150, 16)))
+
+
+def quiz(W, H, two=False):
+    """title of the quiz on disc 3 (file 10, two halves of 144 x 75): gold letters like the original's, small line on top"""
+    if two: L = [('BLOOD OF ZEON', 15, 34, W - 8), ('QUIZ', 51, 22, 84)]
+    else: L = [('BLOOD OF ZEON QUIZ', 18, 52, W - 8)]
+    col = np.zeros((H, W, 3)); al = np.zeros((H, W), bool)
+    for s, y, h, w in L:
+        m = words(s, 68, 56, .2, 1, 3, 14).resize((w * S, h * S), Image.LANCZOS); c, a = metal(W, H, m, (W - w) / 2, y, GILT, (176, 128, 70), (1, .72, .30)); k = a & ~al if s == 'QUIZ' else a; col[k] = c[k]; al |= a
+    f = ImageFont.truetype(SANS, 12 * S); f.set_variation_by_axes([700, 88]); q = Image.new('L', (W * S, 14 * S)); d = ImageDraw.Draw(q); n = [f.getlength(c) + .8 * S for c in SMALL]; x = (W * S - sum(n)) / 2
+    for c, k in zip(SMALL, n): d.text((x, 11.5 * S), c, font=f, fill=255, anchor='ls'); x += k
+    a = np.array(q) > 127; e = grow(a, int(1.1 * S)); t = np.zeros(a.shape + (3,)); t[e] = (30, 18, 6); t[a] = (250, 196, 60)
+    A = e.reshape(14, S, W, S).mean((1, 3)); T = (t * e[..., None]).reshape(14, S, W, S, 3).mean((1, 3)) / np.maximum(A, .001)[..., None]; k = A > .4
+    col[:14][k] = T[k]; al[:14] |= k; return col, al
+
+
 def index(col, al, pal, blue=0):
     ok = [i for i in range(1, len(pal)) if pal[i][3]]; P = np.array([pal[i][:3] for i in ok], float); c = col * (1 - blue, 1 - blue, 1 + blue)
     d = ((c[:, :, None] - P[None, None]) ** 2 * (1, 1.4, .8)).sum(-1); return np.where(al, np.array(ok)[d.argmin(-1)], 0).astype(np.uint8)
